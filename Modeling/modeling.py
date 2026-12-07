@@ -156,5 +156,5 @@ if __name__ == "__main__":
         # - run sampler
         idata = pm.sample(cores=4, tune=3000, draws=3000, step=pm.NUTS(target_accept=.9))
         pm.compute_log_likelihood(idata)
-        path = Path('Posteriors/best-inflated.nc')
+        path = Path('Posteriors/pptalpha.nc')
         idata.to_netcdf(path)
